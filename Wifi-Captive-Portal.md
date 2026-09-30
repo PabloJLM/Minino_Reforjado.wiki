@@ -1,6 +1,6 @@
 # Wifi Captive Portal
 
-Crea una red WiFi con un portal cautivo, para pruebas de ingeniería social: cualquiera que se conecte ve una página que le pide credenciales (o lo que tenga el portal), y queda registrado en un log.
+Crea una red WiFi con un portal cautivo, para pruebas de ingeniería social: cualquiera que se conecte ve una página que le pide credenciales (o lo que tenga el portal, ya que el html y css es editable por SD), y queda registrado en un log.
 
 ## Cómo se usa
 

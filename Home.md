@@ -1,8 +1,10 @@
 # Camioneta — Wiki
 
-Guía de uso de cada app y ajuste de la camioneta (ESP32-C6). Para hardware, pines y estructura de archivos ve el [README](https://github.com/PabloJLM/Cyber_camioneta#readme) del repo.
+Guía de uso de cada app y ajuste de la camioneta 
 
-Navegación: SELECT, UP, DOWN, BACK (los 4 botones físicos del dispositivo).
+Para hardware, pines y estructura de archivos ve el [README](https://github.com/PabloJLM/Cyber_camioneta#readme) del repo.
+
+Navegación: SELECT, UP, DOWN, BACK 
 
 ## Apps
 
@@ -24,3 +26,7 @@ Navegación: SELECT, UP, DOWN, BACK (los 4 botones físicos del dispositivo).
 - [Terminal Avanzada](Ajustes-Terminal-Avanzada)
 - [BT Spam](Ajustes-BT-Spam)
 - [Con. Remota (FTP)](Ajustes-Con-Remota-FTP)
+
+## Tutoriales
+
+- [Tutoriales (conexion serial, FTP, terminal remota, SD)](Tutoriales)

@@ -1,6 +1,6 @@
 # SD Storage
 
-Administrador de archivos de la SD **por WiFi** (no es un navegador en pantalla — crea su propia red).
+Administrador de archivos de la SD **por WiFi** (no es un navegador en pantalla, crea su propia red).
 
 ## Cómo se usa
 

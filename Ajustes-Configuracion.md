@@ -9,7 +9,7 @@ Ajustes generales del dispositivo.
 
 ## Opciones
 
-- **Splash** — elige la pantalla de bienvenida (UP/DOWN cambia, SEL guarda, BACK cancela).
-- **Color breath** — elige el patrón de "respiración" de color de los NeoPixels (UP/DOWN cambia, SEL guarda, BACK cancela).
-- **Brillo** — ajusta el brillo general (UP/DOWN cambia, SEL guarda, BACK cancela).
-- **Borrar toda la configuración** — resetea todos los ajustes a los valores de fábrica (pide confirmación: SEL = sí, BACK = no).
+- **Splash** — elige la pantalla de bienvenida 
+- **Color breath** — elige el patrón de "respiración" de color de los NeoPixels 
+- **Brillo** — ajusta el brillo general
+- **Borrar toda la configuración** — resetea todos los ajustes a los valores de fábrica

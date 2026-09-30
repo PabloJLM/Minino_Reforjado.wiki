@@ -2,7 +2,7 @@
 
 Muestra la posición en vivo que da el módulo GPS (ATGM336H-6N-74).
 
-> ⚠️ No se ha probado a fondo. El módulo prende y da señal, pero no está confirmado que la pantalla muestre bien la posición.
+> No se ha probado a fondo. El módulo prende y da señal, pero no está confirmado que si muestre la posicion
 
 ## Cómo se usa
 

@@ -1,6 +1,6 @@
 # AP Flood
 
-Llena el entorno de redes WiFi falsas (SSIDs inventados), para pruebas de saturación/spam de redes.
+Llena el entorno de redes WiFi falsas, para pruebas de saturación/spam de redes.
 
 ## Cómo se usa
 

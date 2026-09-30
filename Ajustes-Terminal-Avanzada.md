@@ -4,7 +4,7 @@ Otra terminal por cable, separada de la de PC-Mode, pensada para configurar AP F
 
 ## Cómo se usa
 
-1. Entra desde AJUSTES → Terminal Avz.
+1. Entra desde AJUSTES -> Terminal Avz.
 2. Conecta el monitor serial de tu PC (115200 baudios).
 3. Escribe `help` para ver los comandos.
 

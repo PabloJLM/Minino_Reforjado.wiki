@@ -19,4 +19,4 @@ Además del FTP, ese mismo modo ofrece una terminal por TCP con dos modos, elegi
 
 ## LabVIEW
 
-Se está armando un gestor en LabVIEW para usar esta conexión (FTP + terminal remota) desde una interfaz en PC, en vez de un cliente FTP genérico o la terminal a mano.
+Se está armando un gestor en LabVIEW para usar esta conexión (FTP + terminal remota) desde una interfaz en PC, en vez de un cliente FTP genérico o la terminal a mano (aun en proceso)

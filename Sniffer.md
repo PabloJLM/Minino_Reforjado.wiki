@@ -4,7 +4,7 @@ Captura paquetes WiFi del ambiente.
 
 ## Cómo se usa
 
-1. Entra a la app desde APPS → Sniffer.
+1. Entra a la app desde APPS -> Sniffer.
 2. La captura se guarda en la SD.
 
 ## Configuración

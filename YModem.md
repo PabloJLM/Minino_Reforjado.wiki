@@ -1,10 +1,10 @@
 # YModem
 
-Transfiere archivos entre la SD y una PC usando el protocolo YMODEM real (no un toolkit, implementación propia del protocolo).
+Transfiere archivos entre la SD y una PC usando el protocolo YMODEM real
 
 ## Cómo se usa
 
-1. Entra a la app desde APPS → YModem.
+1. Entra a la app desde APPS -> YModem.
 2. Conecta la camioneta a la PC por cable.
 3. La pantalla muestra una lista: arriba `[ Recibir archivo ]`, y debajo los archivos de la raíz de la SD.
    - UP/DOWN mueve la selección.

@@ -7,12 +7,12 @@ Manda anuncios Bluetooth que hacen aparecer los popups de emparejamiento de dist
 - Apple
 - Microsoft
 - Samsung
-- Fast Pair (Android/Google) — ⚠️ puede reiniciar el equipo en hardware real, el código está pero se dejó desactivado hasta arreglar la causa
-- Flipper Zero — mismo problema que el de arriba
+- Fast Pair
+- Flipper Zero (no probado)
 
 ## Cómo se usa
 
-1. Entra a la app desde APPS → Bluetooth Spam.
+1. Entra a la app desde APPS -> Bluetooth Spam.
 2. La pantalla muestra el fabricante actual y el estado (**ON** / **OFF**).
 3. SEL inicia o detiene el anuncio.
 4. Mientras está activo, va rotando automáticamente entre los fabricantes habilitados (ver abajo), cada cierto tiempo.
@@ -20,4 +20,5 @@ Manda anuncios Bluetooth que hacen aparecer los popups de emparejamiento de dist
 
 ## Elegir qué fabricantes están disponibles
 
-Desde **Ajustes → BT Spam** hay una lista donde se activa/desactiva cada fabricante (los marcados con `!` son los que pueden reiniciar el equipo). Eso controla cuáles entran en la rotación de esta app.
+Desde **Ajustes → BT Spam** hay una lista donde se activa/desactiva cada fabricante 
+Eso controla cuáles entran en la rotación de esta app.
