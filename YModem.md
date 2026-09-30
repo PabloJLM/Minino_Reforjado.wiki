@@ -15,4 +15,4 @@ Transfiere archivos entre la SD y una PC usando el protocolo YMODEM real
 
 ## Del lado de la PC
 
-Se probó con **CoolTerm** (Connection → Receive Ymodem... / Send Ymodem...). Es lento y solo se confirmó funcionando bien con esa herramienta — otras (CuteCom, PuTTY) tuvieron problemas o no soportan YMODEM.
+Se probó con **CoolTerm** (Connection -> Receive Ymodem... / Send Ymodem...). Es lento y solo se confirmó funcionando bien con esa herramienta — otras (CuteCom, PuTTY) tuvieron problemas o no soportan YMODEM.
