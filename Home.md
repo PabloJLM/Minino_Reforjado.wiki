@@ -17,6 +17,8 @@ Navegación: SELECT, UP, DOWN, BACK
 - [PC-Mode](PC-Mode)
 - [YModem](YModem)
 - [BLE Scanner](BLE-Scanner)
+- [Mensajes ESP NOW](Mensajes-ESP-NOW)
+- [Terminal de Mensajes](Terminal-de-Mensajes)
 
 ## Ajustes
 

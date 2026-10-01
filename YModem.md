@@ -1,6 +1,6 @@
 # YModem
 
-Transfiere archivos entre la SD y una PC usando el protocolo YMODEM real
+Transfiere archivos entre la SD y una PC usando el protocolo YMODEM
 
 ## Cómo se usa
 

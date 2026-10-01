@@ -8,13 +8,4 @@ Guías paso a paso para conectarte a la camioneta desde tu PC.
 4. [Conexión remota con terminal Linux al FTP](Tutorial-Linux-FTP-Terminal) — `curl` / `ftp` por línea de comandos.
 5. [Terminal Avanzada](Ajustes-Terminal-Avanzada) — comandos de configuración por cable (wifi, portal, sniffer, etc).
 6. [SD Storage](Ajustes-SD-Storage) — administrador de archivos de la SD por WiFi.
-
-## Imágenes
-
-Las imágenes de estos tutoriales van en la carpeta `imgs/` de este repo de la wiki (junto a los archivos `.md`). Para referenciarlas en una página, usa ruta relativa:
-
-```
-![Descripción de la imagen](imgs/nombre-archivo.png)
-```
-
-Ejemplo: una captura del login de FileZilla se guardaría como `imgs/filezilla-login.png` y se referenciaría así en `Tutorial-FileZilla-FTP.md`.
+7. [Mensajería ESP-NOW entre camionetas](Tutorial-Mensajeria-ESPNOW) — mensajes prehechos y chat libre, sin WiFi ni internet.
