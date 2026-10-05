@@ -4,41 +4,45 @@ Cómo conectarte con PuTTY a la terminal remota por TCP (puerto 2323) de [Con. R
 
 ## 1. Activa Con. Remota en la camioneta
 
-1. En el dispositivo: AJUSTES → Con. Remota.
-2. SEL para iniciar (si está INACTIVO).
-3. Cuando quede **ACTIVO**, anota la IP que muestra (por defecto `192.168.4.1` si está en modo AP propio).
+1. En el dispositivo: AJUSTES -> Con. Remota.
+2. Iniciar la conexion
+3. Conectarte al Wifi de la camioneta
 
-## 2. Conéctate a la red WiFi de la camioneta
-
-Desde tu PC, conéctate a la red que la camioneta creó (estas credenciales son editables por terminal o en codigo) 
-## 3. Configura PuTTY
+## 2. Configura PuTTY
 
 1. Abre PuTTY.
-2. Tipo de conexión: **Raw** (no uses SSH ni Telnet — la terminal remota habla texto plano sobre TCP).
+2. Tipo de conexión: **Raw** (no usar SSH ni Telnet, la terminal remota usa texto sobre TCP).
 3. Host Name (or IP address): `192.168.4.1`
 4. Port: `2323`
 5. Open.
 
-![Configuracion de sesion Raw en PuTTY](imgs/putty-raw-config.png)
+![Configuracion de sesion en PuTTY](imgs/remota1.png)
 
-## 4. Elige el modo de terminal
+## 3. Elige el modo de terminal
 
 Al conectar, la camioneta presenta los dos modos disponibles: 
 
-```
-1) Regular   (PC-Mode: piano, ls, cat, flood...)
-2) Avanzada  (Ajustes: wifi, portal, sniffer...)
-```
+![seleccion de modos](imgs/remota2.png)
 
-Escribe `1` o `2` y Enter según lo que necesites:
+Escribe `1` o `2` y Enter según la terminal que se vaya a usar
 
-- **Regular** — los mismos comandos que PC-Mode por cable (ls, cat, flood, piano, etc).
-- **Avanzada** — los mismos comandos que Terminal Avanzada por cable (wifi, portal, sniffer, btspam, etc — ver [Terminal Avanzada](Ajustes-Terminal-Avanzada)).
+### Regular
+los mismos comandos que PC-Mode por cable (ls, cat, flood, piano, etc) 
 
-Una vez adentro, escribe `help` para ver los comandos del modo elegido.
+Para mas informacion ver [PC-Mode](PC-Mode)
+
+![regular](imgs/remota3.png)
+
+
+### Avanzada
+los mismos comandos que Terminal Avanzada por cable (wifi, portal, sniffer, btspam, etc)
+
+Para mas informacion ver [Terminal Avanzada](Ajustes-Terminal-Avanzada)
+
+![avanzada](imgs/remota4.png)
+
 
 ## Notas
 
-- Es una sola terminal remota a la vez; no la uses al mismo tiempo que el FTP si notas que se traba.
-- BACK en el dispositivo cierra la conexión remota y te saca del modo.
-- Si PuTTY no conecta, revisa que estés en la red WiFi de la camioneta (no en tu WiFi normal) y que el modo Con. Remota siga ACTIVO.
+- Es una sola terminal remota a la vez, no debe usarse al mismo tiempo que el FTP
+
