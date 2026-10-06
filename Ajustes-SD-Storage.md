@@ -71,3 +71,4 @@ Luego subimos los archivos, veremos que debajo dira: **Listo, recarga la pagina 
 
 Recargamos la pagina y veremos que los cambios se aplicaron y asimismo se quedaron escritos en la memoria del microcontrolador 
 ![pc](imgs/sd10.png)
+![pc](imgs/sd11.jpeg)
