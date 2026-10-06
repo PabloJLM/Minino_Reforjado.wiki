@@ -1,4 +1,4 @@
-# Camioneta — Wiki
+![Banner](imgs/camioneta-menu.png)
 
 Guía de uso de cada app y ajuste de la camioneta 
 
