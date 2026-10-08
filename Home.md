@@ -32,3 +32,7 @@ Navegación: SELECT, UP, DOWN, BACK
 ## Tutoriales
 
 - [Tutoriales (conexion serial, FTP, terminal remota, SD)](Tutoriales)
+
+## Addons
+
+- [Addons (modulos externos UART / PCB dedicada)](Addons)
