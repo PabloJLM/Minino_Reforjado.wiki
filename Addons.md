@@ -1,8 +1,6 @@
 # Addons
 
-Módulos externos que se le pueden agregar a la camioneta por UART (directo) o por PCB dedicada (con un microcontrolador puente hacia UART cuando el módulo no habla UART nativamente).
-
-Cada módulo tiene un espacio para foto — reemplaza `PON_AQUI_EL_LINK_DE_LA_FOTO` por el link de la imagen.
+Módulos externos que se le pueden agregar a la camioneta por UART (directo) o por PCB dedicada usando un puente UART y otro MCU
 
 ## Addons con módulos comerciales (UART)
 
