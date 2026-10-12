@@ -53,4 +53,6 @@ Al abrir el monitor vas a ver los mensajes de bienvenida e instrucciones que la 
 *Escribe `help` para ver los comandos disponibles de esa pantalla.*
 ![help](imgs/screen3.png)
 
+Para mas informacion de los comandos disponibles visita la pagina de [PC-Mode](PC-Mode.md)
+
 >Como podemos ver, todas las formas llevan al **mismo resultado**, poder interactuar con la camioneta por medio del puerto serial y su terminal.
