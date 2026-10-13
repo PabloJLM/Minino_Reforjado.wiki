@@ -9,4 +9,4 @@ Guías paso a paso para conectarte a la camioneta desde tu PC.
 5. [Terminal Avanzada](Ajustes-Terminal-Avanzada) 
 6. [SD Storage](Ajustes-SD-Storage) 
 7. [Mensajería ESP-NOW entre camionetas](Tutorial-Mensajeria-ESPNOW)
-8. [Demo de RISC V (Valido para ESP32 C6 y C5)]()
+8. [Demo de RISC V (Valido para ESP32 C6 y C5)](Tutorial-RISCV)
