@@ -1,6 +1,6 @@
 # Terminal Avanzada
 
-Otra terminal por cable, separada de la de PC-Mode, pensada para configurar AP Flood, Sniffer, Captive Portal, BT Spam y la conexión WiFi — y también donde viven las demos de [ALU RISC-V](Tutorial-RISCV) y [AES](Tutorial-AES).
+Otra terminal por cable, separada de la de PC-Mode, pensada para configurar AP Flood, Sniffer, Captive Portal, BT Spam y la conexión WiFi, y lasas demos de [ALU RISC-V](Tutorial-RISCV) y [AES](Tutorial-AES).
 
 ## Cómo se usa
 

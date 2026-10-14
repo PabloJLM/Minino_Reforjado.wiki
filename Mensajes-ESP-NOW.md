@@ -4,8 +4,8 @@ Manda mensajes prehechos a otra(s) camioneta(s) (o a todas las que estén cerca)
 
 ## Cómo se usa
 
-1. Entra desde APPS → Mensajes ESP NOW.
-2. **Elegir destino:** la pantalla muestra una lista — `Todos` arriba, y debajo cada camioneta detectada (identificada por un ID de 4 caracteres hex, ej. `A3F2`).
+1. Entra desde APPS -> Mensajes ESP NOW.
+2. **Elegir destino:** la pantalla muestra una lista `Todos` arriba, y debajo cada camioneta detectada (identificada por un ID de 4 caracteres hex, ej. `A3F2`).
    - UP/DOWN mueve la selección.
    - SEL confirma el destino y pasa al catálogo.
 3. **Catálogo de mensajes:** con el destino ya elegido, UP/DOWN recorre una lista de mensajes prehechos:
@@ -23,6 +23,6 @@ Manda mensajes prehechos a otra(s) camioneta(s) (o a todas las que estén cerca)
 
 - El ESP-NOW solo está prendido mientras esta app está activa (se apaga al salir), para no chocar con el WiFi que usan otras apps de la camioneta.
 - `Todos` manda el mensaje a todas las camionetas en rango. Elegir una camioneta específica de la lista lo manda solo a esa.
-- La lista de destinos se arma sola conforme la camioneta va "viendo" a otras por ESP-NOW — si no aparece ninguna, puede que la otra camioneta no esté cerca o no tenga una app de mensajería abierta.
+- La lista de destinos se arma sola conforme la camioneta va "viendo" a otras por ESP-NOW, si no aparece ninguna, puede que la otra camioneta no esté cerca o no tenga una app de mensajería abierta.
 
 Para mandar texto libre (no solo mensajes prehechos) usa [Terminal de Mensajes](Terminal-de-Mensajes).

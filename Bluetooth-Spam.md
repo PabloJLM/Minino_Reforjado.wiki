@@ -20,5 +20,5 @@ Manda anuncios Bluetooth que hacen aparecer los popups de emparejamiento de dist
 
 ## Elegir qué fabricantes están disponibles
 
-Desde **Ajustes → BT Spam** hay una lista donde se activa/desactiva cada fabricante 
+Desde **Ajustes -> BT Spam** hay una lista donde se activa/desactiva cada fabricante 
 Eso controla cuáles entran en la rotación de esta app.

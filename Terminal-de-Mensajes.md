@@ -1,10 +1,10 @@
 # Terminal de Mensajes
 
-Chat libre por ESP-NOW con una o más camionetas, usando el monitor serial (cable USB) como interfaz — para mandar texto libre, a diferencia de [Mensajes ESP NOW](Mensajes-ESP-NOW) que solo manda mensajes prehechos.
+Chat libre por ESP-NOW con una o más camionetas, usando el monitor serial (cable USB) como interfaz, para mandar texto libre, a diferencia de [Mensajes ESP NOW](Mensajes-ESP-NOW) que solo manda mensajes prehechos.
 
 ## Cómo se usa
 
-1. Entra desde APPS → Terminal de Mensajes. La pantalla del dispositivo solo avisa "Ver monitor serial" — toda la interacción es por el monitor serial.
+1. Entra desde APPS -> Terminal de Mensajes. La pantalla del dispositivo solo avisa "Ver monitor serial" — toda la interacción es por el monitor serial.
 2. Abre el monitor serial de tu PC a **115200 baudios** (ver [Tutorial: Conexión serial](Tutorial-Conexion-Serial)).
 3. Al entrar se imprime un banner con tu propio ID (4 caracteres hex) y la lista de comandos.
 4. Escribe comandos y Enter.

@@ -4,7 +4,7 @@ Llena el entorno de redes WiFi falsas, para pruebas de saturación/spam de redes
 
 ## Cómo se usa
 
-1. Entra a la app desde APPS → AP Flood.
+1. Entra a la app desde APPS -> AP Flood.
 2. La pantalla muestra el estado (**ACTIVO** / **IDLE**) y datos del flood en curso.
 3. SEL prende o apaga el flood.
 4. BACK sale al menú.

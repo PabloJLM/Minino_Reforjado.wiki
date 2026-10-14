@@ -4,7 +4,7 @@ Lista de fabricantes que puede usar la app **Bluetooth Spam**. Aquí se activa o
 
 ## Cómo se usa
 
-1. Entra desde AJUSTES → BT Spam.
+1. Entra desde AJUSTES -> BT Spam.
 2. UP/DOWN mueve la selección entre fabricantes.
 3. SEL activa/desactiva el fabricante seleccionado.
 4. BACK sale al menú de Ajustes.
