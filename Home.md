@@ -19,6 +19,8 @@ Navegación: SELECT, UP, DOWN, BACK
 - [BLE Scanner](BLE-Scanner)
 - [Mensajes ESP NOW](Mensajes-ESP-NOW)
 - [Terminal de Mensajes](Terminal-de-Mensajes)
+- [ALU RISC-V](Tutorial-RISCV)
+- [AES Demo](Tutorial-AES)
 
 ## Ajustes
 
