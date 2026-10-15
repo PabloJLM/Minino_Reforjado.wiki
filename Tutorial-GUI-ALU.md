@@ -35,8 +35,8 @@ Muestra A, B y R como registros de 8 bits junto con las flags, en vez de tener q
 ### Sobre las flags
 
 - **Z** (Zero): se activa cuando el resultado es 0.
-- **N** (Negative): se activa cuando el bit mas significativo (bit 7) del resultado es 1.
-- **OVF** (Overflow): solo aplica a `add` y `sub` — se activa cuando hay overflow con signo (dos numeros del mismo signo dan un resultado de signo distinto). En las demas operaciones (`and`, `or`, `xor`, `sll`, `srl`, `sltu`) siempre es 0.
+- **N** (Negative): solo aplica a `sub` — se activa cuando `A < B`, es decir cuando el resultado real de la resta es negativo. En las demas operaciones siempre es 0.
+- **OVF** (Overflow): solo aplica a `add` — se activa cuando `A + B` supera 255 (se sale del rango de 8 bits sin signo). En las demas operaciones siempre es 0.
 - **C** (Carry): en `add` es el acarreo de la suma de 8 bits; en `sub` es el "borrow" (se activa si A < B sin signo); en `sll`/`srl` es el ultimo bit que se sale por el corrimiento; en el resto siempre es 0.
 
 ### Si no reconoce la respuesta de la ALU
