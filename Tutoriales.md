@@ -11,3 +11,4 @@ Guías paso a paso para conectarte a la camioneta desde tu PC.
 7. [Mensajería ESP-NOW entre camionetas](Tutorial-Mensajeria-ESPNOW)
 8. [Demo de RISC V (Valido para ESP32 C6 y C5)](Tutorial-RISCV)
 9. [Demo de AES-128](Tutorial-AES)
+10. [GUI de Python para la ALU](Tutorial-GUI-ALU)

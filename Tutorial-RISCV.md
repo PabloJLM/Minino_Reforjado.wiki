@@ -70,3 +70,4 @@ La camioneta funciona a **115200 baudios**, 8N1 (8 bits, sin paridad, 1 bit de p
 
     Como podemos ver los resultados y respectivas flags vemos que la ALU funciona 
 
+Tambien existe una [GUI de Python](Tutorial-GUI-ALU) para manejar la ALU sin escribir los comandos a mano.
