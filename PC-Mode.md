@@ -21,6 +21,8 @@ Conecta la camioneta a una PC por cable USB y se maneja todo desde una terminal 
 | `piano` | mini piano por serial (notas: DO RE MI FA SOL LA SI DO2) |
 | `ls` | listar archivos de la SD |
 | `cat <archivo>` | ver un archivo de la SD |
+| `sdinfo` | tipo y espacio de la SD |
+| `wifiscan` | escanea redes WiFi cercanas |
 | `flood{...}` | SSIDs del AP Flood (máx. 6) |
 | `logcap` | últimos 5 logs del portal cautivo |
 | `logfull` | todos los logs del portal cautivo |
