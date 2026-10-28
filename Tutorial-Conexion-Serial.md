@@ -1,5 +1,7 @@
 # Tutorial: Conexión serial
 
+> **Nota:** las capturas de este tutorial muestran el nombre anterior del proyecto, *camioneta* (alusión a la forma del layout, parecida a una camioneta de Guatemala). El proyecto ahora se llama **Minino Reforjado**.
+
 Cómo conectarte al Minino Reforjado por cable USB para ver sus mensajes y usar las terminales que van por Serial (PC-Mode, Terminal Avanzada, Ayuda).
 
 ## Qué necesitas

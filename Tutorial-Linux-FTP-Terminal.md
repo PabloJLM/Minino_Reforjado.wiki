@@ -1,5 +1,7 @@
 # Tutorial: Conexión remota con terminal Linux al FTP
 
+> **Nota:** las capturas de este tutorial muestran el nombre anterior del proyecto, *camioneta* (alusión a la forma del layout, parecida a una camioneta de Guatemala). El proyecto ahora se llama **Minino Reforjado**.
+
 Cómo conectarte por línea de comandos (sin FileZilla) al servidor FTP de [Con. Remota (FTP)](Ajustes-Con-Remota-FTP), usando `curl` o el cliente `ftp` de Linux.
 
 ## 1. Activa Con. Remota y conéctate a su WiFi

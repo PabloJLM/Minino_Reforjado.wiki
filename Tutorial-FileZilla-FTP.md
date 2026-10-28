@@ -1,5 +1,7 @@
 # Tutorial: Conexión remota con FileZilla al FTP
 
+> **Nota:** las capturas de este tutorial muestran el nombre anterior del proyecto, *camioneta* (alusión a la forma del layout, parecida a una camioneta de Guatemala). El proyecto ahora se llama **Minino Reforjado**.
+
 Cómo conectarte con FileZilla al servidor FTP que levanta el Minino Reforjado en [Con. Remota (FTP)](Ajustes-Con-Remota-FTP).
 
 ## 1. Activa Con. Remota en el Minino Reforjado

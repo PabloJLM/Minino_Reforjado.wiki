@@ -1,5 +1,7 @@
 # Tutorial: Mensajería ESP-NOW entre Mininos Reforjados
 
+> **Nota:** las capturas de este tutorial muestran el nombre anterior del proyecto, *camioneta* (alusión a la forma del layout, parecida a una camioneta de Guatemala). El proyecto ahora se llama **Minino Reforjado**.
+
 Cómo mandar mensajes entre dos (o más) Mininos Reforjados usando ESP-NOW, sin WiFi ni internet, solo necesitan estar en rango entre si
 
 ## Qué necesitas

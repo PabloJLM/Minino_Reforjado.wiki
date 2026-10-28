@@ -2,6 +2,8 @@
 
 Guía de uso de cada app y ajuste del Minino Reforjado 
 
+> **Nota sobre el nombre:** el proyecto se llamó antes *camioneta* El nombre hace referencia a la forma del layout, parecida a una camioneta de Guatemala. Ahora se llama **Minino Reforjado**; algunas capturas de pantalla en esta wiki todavía muestran el nombre anterior.
+
 Para hardware, pines y estructura de archivos ve el [README](https://github.com/PabloJLM/Minino_Reforjado#readme) del repo.
 
 Navegación: SELECT, UP, DOWN, BACK 

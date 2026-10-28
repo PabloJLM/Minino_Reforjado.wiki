@@ -1,5 +1,7 @@
 # Tutorial: Conexión a terminal remota con PuTTY
 
+> **Nota:** las capturas de este tutorial muestran el nombre anterior del proyecto, *camioneta* (alusión a la forma del layout, parecida a una camioneta de Guatemala). El proyecto ahora se llama **Minino Reforjado**.
+
 Cómo conectarte con PuTTY a la terminal remota por TCP (puerto 2323) de [Con. Remota (FTP)](Ajustes-Con-Remota-FTP), sin usar el cable USB.
 
 ## 1. Activa Con. Remota en el Minino Reforjado

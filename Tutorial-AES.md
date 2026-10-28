@@ -1,5 +1,7 @@
 # Tutorial: Demo de cifrado y descifrado AES en ESP32 
 
+> **Nota:** las capturas de este tutorial muestran el nombre anterior del proyecto, *camioneta* (alusión a la forma del layout, parecida a una camioneta de Guatemala). El proyecto ahora se llama **Minino Reforjado**.
+
 ## Qué necesitas
 - Una ESP32 con unidad criptografica de hardware
 - Cable USB al Minino Reforjado o su conexion remota
