@@ -1,6 +1,7 @@
 # Tutorial: Demo de ALU en RISC V
 
-> **Nota:** las capturas de este tutorial muestran el nombre anterior del proyecto, *camioneta* (alusión a la forma del layout, parecida a una camioneta de Guatemala). El proyecto ahora se llama **Minino Reforjado**.
+> **Nota sobre el nombre:** el proyecto se llamó antes *camioneta* El nombre hace referencia a la forma del layout, parecida a una camioneta de Guatemala. Ahora se llama **Minino Reforjado**; algunas capturas de pantalla en esta wiki todavía muestran el nombre anterior.
+
 Como utilizar y como funciona la demostracion de como correr programas en ensamblador [RISC V](https://riscv.org/) desde la ESP32 (valido unicamente para ESP32 que esten hechas en arquitectura RISC V como la C6, C5, C3, H2, P4, S31)
 
 Existen 2 formas para poder ejecutar el Demo de RISC V:
