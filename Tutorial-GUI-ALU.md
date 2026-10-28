@@ -10,11 +10,11 @@ Muestra A, B y R como registros de 8 bits junto con las flags, en vez de tener q
     ```
     pip install pyserial
     ```
-- La camioneta conectada por USB.
+- El Minino Reforjado conectado por USB.
 
 ### Pasos
 
-1. En la camioneta, entra a **AJUSTES -> Terminal Avz** 
+1. En el Minino Reforjado, entra a **AJUSTES -> Terminal Avz** 
     ![terminal avz](imgs/guialu1.jpeg)
 
 2. Edita la constante `PORT` al inicio de `visor_alu.py` con tu puerto serial (`/dev/ttyACM0` en Linux, `COM3` por ejemplo en Windows).
@@ -29,7 +29,7 @@ Muestra A, B y R como registros de 8 bits junto con las flags, en vez de tener q
 4. Elegi los operandos **A** y **B**, y la operacion **OP** en el menu desplegable.
     ![GUI](imgs/guialu4.png)
 
-5. Presiona **Play**. La GUI manda los comandos a la camioneta y muestra el resultado en el registro **R**, junto con las flags `Z N OVF C`.
+5. Presiona **Play**. La GUI manda los comandos al Minino Reforjado y muestra el resultado en el registro **R**, junto con las flags `Z N OVF C`.
     ![GUI](imgs/guialu5.png)
 
 ### Sobre las flags

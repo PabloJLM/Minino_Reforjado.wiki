@@ -1,11 +1,11 @@
 # Mensajes ESP NOW
 
-Manda mensajes prehechos a otra(s) camioneta(s) (o a todas las que estén cerca) por ESP-NOW, sin necesidad de red WiFi ni internet — solo que estén dentro de rango de radio.
+Manda mensajes prehechos a otro(s) Minino(s) Reforjado(s) (o a todos los que estén cerca) por ESP-NOW, sin necesidad de red WiFi ni internet — solo que estén dentro de rango de radio.
 
 ## Cómo se usa
 
 1. Entra desde APPS -> Mensajes ESP NOW.
-2. **Elegir destino:** la pantalla muestra una lista `Todos` arriba, y debajo cada camioneta detectada (identificada por un ID de 4 caracteres hex, ej. `A3F2`).
+2. **Elegir destino:** la pantalla muestra una lista `Todos` arriba, y debajo cada Minino Reforjado detectado (identificado por un ID de 4 caracteres hex, ej. `A3F2`).
    - UP/DOWN mueve la selección.
    - SEL confirma el destino y pasa al catálogo.
 3. **Catálogo de mensajes:** con el destino ya elegido, UP/DOWN recorre una lista de mensajes prehechos:
@@ -21,8 +21,8 @@ Manda mensajes prehechos a otra(s) camioneta(s) (o a todas las que estén cerca)
 
 ## Notas
 
-- El ESP-NOW solo está prendido mientras esta app está activa (se apaga al salir), para no chocar con el WiFi que usan otras apps de la camioneta.
-- `Todos` manda el mensaje a todas las camionetas en rango. Elegir una camioneta específica de la lista lo manda solo a esa.
-- La lista de destinos se arma sola conforme la camioneta va "viendo" a otras por ESP-NOW, si no aparece ninguna, puede que la otra camioneta no esté cerca o no tenga una app de mensajería abierta.
+- El ESP-NOW solo está prendido mientras esta app está activa (se apaga al salir), para no chocar con el WiFi que usan otras apps del Minino Reforjado.
+- `Todos` manda el mensaje a todos los Mininos Reforjados en rango. Elegir un Minino Reforjado específico de la lista lo manda solo a ese.
+- La lista de destinos se arma sola conforme el Minino Reforjado va "viendo" a otros por ESP-NOW, si no aparece ninguno, puede que el otro Minino Reforjado no esté cerca o no tenga una app de mensajería abierta.
 
 Para mandar texto libre (no solo mensajes prehechos) usa [Terminal de Mensajes](Terminal-de-Mensajes).

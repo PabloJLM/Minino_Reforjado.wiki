@@ -1,32 +1,32 @@
-# Tutorial: Mensajería ESP-NOW entre camionetas
+# Tutorial: Mensajería ESP-NOW entre Mininos Reforjados
 
-Cómo mandar mensajes entre dos (o más) camionetas usando ESP-NOW, sin WiFi ni internet, solo necesitan estar en rango entre si
+Cómo mandar mensajes entre dos (o más) Mininos Reforjados usando ESP-NOW, sin WiFi ni internet, solo necesitan estar en rango entre si
 
 ## Qué necesitas
 
-- Dos o más camionetas encendidas y en rango de radio
-- Para [Terminal de Mensajes](Terminal-de-Mensajes) además necesitas cable USB y un monitor serial en al menos una de las camionetas (ver [Tutorial: Conexión serial](Tutorial-Conexion-Serial)).
+- Dos o más Mininos Reforjados encendidos y en rango de radio
+- Para [Terminal de Mensajes](Terminal-de-Mensajes) además necesitas cable USB y un monitor serial en al menos uno de los Mininos Reforjados (ver [Tutorial: Conexión serial](Tutorial-Conexion-Serial)).
 
 ## Opción A: mensajes prehechos rápidos
 
 Usa [Mensajes ESP NOW](Mensajes-ESP-NOW) cuando solo necesitas avisar algo rápido del catálogo (Todo OK, Necesito ayuda, Reagrupar aqui, etc), sin cable.
 
-Primero, se debe entender que cada camioneta tiene su propia direccion MAC, puede ser obtenida de diversas formas.
-En este caso ya sabemos las direcciones MAC de las dos camionetas que usaremos:
+Primero, se debe entender que cada Minino Reforjado tiene su propia direccion MAC, puede ser obtenida de diversas formas.
+En este caso ya sabemos las direcciones MAC de los dos Mininos Reforjados que usaremos:
 
-![ID de camionetas](imgs/ESPNOW1.png)
+![ID de Mininos Reforjados](imgs/ESPNOW1.png)
 
-1. En cada camioneta que quieras que participe: APPS -> Mensajes ESP NOW.
-![apps camionetas](imgs/ESPNOW2.png)
+1. En cada Minino Reforjado que quieras que participe: APPS -> Mensajes ESP NOW.
+![apps Mininos Reforjados](imgs/ESPNOW2.png)
 
-2. En la pantalla de elegir destino, esperá un momento a que aparezcan las demás camionetas detectadas 
+2. En la pantalla de elegir destino, esperá un momento a que aparezcan los demás Mininos Reforjados detectados 
 ![Mensajeria](imgs/ESPNOW3.png)
 
-3. Elige `Todos` (para avisar a todas) o una camioneta específica de la lista
+3. Elige `Todos` (para avisar a todos) o un Minino Reforjado específico de la lista
 4. En el catálogo, UP/DOWN para elegir el mensaje y SEL para mandarlo.
 ![Send](imgs/ESPNOW4.png)
 
-5. En la otra(s) camioneta(s), el mensaje recibido aparece solo, abajo de su propia pantalla (si también tienen la app abierta).
+5. En el/los otro(s) Minino(s) Reforjado(s), el mensaje recibido aparece solo, abajo de su propia pantalla (si también tienen la app abierta).
 ![Send](imgs/ESPNOW5.png)
 
 ## Opción B: chat de texto libre
@@ -35,25 +35,25 @@ Usa [Terminal de Mensajes](Terminal-de-Mensajes) cuando se deba enviar un mensaj
 
 ![terminal tx](imgs/ESPNNOW6.jpeg)
 
-1. Conecta por cable USB la camioneta desde la que vas a escribir, y abre el monitor serial a 115200 baudios.
-2. En esa camioneta: APPS -> Terminal de Mensajes.
+1. Conecta por cable USB el Minino Reforjado desde el que vas a escribir, y abre el monitor serial a 115200 baudios.
+2. En ese Minino Reforjado: APPS -> Terminal de Mensajes.
 ![Config](imgs/ESPNOW8.png)
 
 3. Anota tu propio ID que aparece en el banner 
 ![Config](imgs/ESPNOW9.png)
-4. En la otra camioneta, entra también a Terminal de Mensajes o a Mensajes ESP NOW (cualquiera de las dos apps participa en la misma red de mensajería)
+4. En el otro Minino Reforjado, entra también a Terminal de Mensajes o a Mensajes ESP NOW (cualquiera de las dos apps participa en la misma red de mensajería)
 ![terminal tx](imgs/ESPNNOW6.jpeg)
 ![terminal rx](imgs/ESPNOW7.jpeg)
 
 5. Para mandar a todas: `send hola a todos`
-- Viendo el mensaje en la camioneta
+- Viendo el mensaje en el Minino Reforjado
 ![desde cam](imgs/ESPNOW10.png)
 
 - Viendo el mensaje en la terminal
 ![desde term](imgs/ESPNOW11.png)
 
 
-6. Para mandar a una camioneta específica: `sendto <su_ID> hola directo` (usa `nodes` o `ls` primero para ver los IDs disponibles).
+6. Para mandar a un Minino Reforjado específico: `sendto <su_ID> hola directo` (usa `nodes` o `ls` primero para ver los IDs disponibles).
 
 - Usando ls o nodes
 ![ls](imgs/ESPNOW12.png)
@@ -71,5 +71,5 @@ Usa [Terminal de Mensajes](Terminal-de-Mensajes) cuando se deba enviar un mensaj
 ## Notas generales
 
 - El ESP-NOW solo está activo mientras cualquiera de las dos apps este abierta no funciona en segundo plano ni mientras estás en otra app.
-- No hace falta que las camionetas estén en la misma red WiFi ni que tengan internet.
-- Si una camioneta no aparece en la lista de destinos o en `nodes`/`ls`, confirma que esté encendida, cerca, y con alguna de las dos apps
+- No hace falta que los Mininos Reforjados estén en la misma red WiFi ni que tengan internet.
+- Si un Minino Reforjado no aparece en la lista de destinos o en `nodes`/`ls`, confirma que esté encendido, cerca, y con alguna de las dos apps

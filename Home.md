@@ -1,8 +1,8 @@
 ![Banner](imgs/camioneta-menu.png)
 
-Guía de uso de cada app y ajuste de la camioneta 
+Guía de uso de cada app y ajuste del Minino Reforjado 
 
-Para hardware, pines y estructura de archivos ve el [README](https://github.com/PabloJLM/Cyber_camioneta#readme) del repo.
+Para hardware, pines y estructura de archivos ve el [README](https://github.com/PabloJLM/Minino_Reforjado#readme) del repo.
 
 Navegación: SELECT, UP, DOWN, BACK 
 

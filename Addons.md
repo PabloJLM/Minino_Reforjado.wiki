@@ -1,12 +1,12 @@
 # Addons
 
-Módulos externos que se le pueden agregar a la camioneta por UART (directo) o por PCB dedicada usando un puente UART y otro MCU
+Módulos externos que se le pueden agregar al Minino Reforjado por UART (directo) o por PCB dedicada usando un puente UART y otro MCU
 
 ## Addons con módulos comerciales (UART)
 
 ### LORA
 
-Comunicación inalámbrica de largo alcance (varios kilómetros) y bajo consumo, ideal para telemetría o mensajería entre camionetas sin depender de WiFi.
+Comunicación inalámbrica de largo alcance (varios kilómetros) y bajo consumo, ideal para telemetría o mensajería entre Mininos Reforjados sin depender de WiFi.
 
 **Módulo RYLR998**
 
@@ -53,7 +53,7 @@ Transmite datos por fibra óptica en vez de cobre — inmune a interferencia ele
 
 ### 4G (llamadas/SMS/datos móviles)
 
-Agrega conectividad celular a la camioneta: llamadas, SMS y datos móviles sin depender de WiFi.
+Agrega conectividad celular al Minino Reforjado: llamadas, SMS y datos móviles sin depender de WiFi.
 
 ![Modulo 4G](https://dfimg.dfrobot.com/enshop/TEL0163/TEL0163_Main_01.jpg)
 

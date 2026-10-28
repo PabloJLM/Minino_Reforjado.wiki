@@ -2,11 +2,11 @@
 
 ## Qué necesitas
 - Una ESP32 con unidad criptografica de hardware
-- Cable USB a la camioneta o su conexion remota
+- Cable USB al Minino Reforjado o su conexion remota
 - Un monitor serial: el de Arduino IDE, PuTTY, o `screen`/`minicom` en Linux.
 ## Velocidad
 
-La camioneta funciona a **115200 baudios**, 8N1 (8 bits, sin paridad, 1 bit de parada). 
+El Minino Reforjado funciona a **115200 baudios**, 8N1 (8 bits, sin paridad, 1 bit de parada). 
 
 *Esta velocidad aplica a todas las terminales por cable del dispositivo*
 

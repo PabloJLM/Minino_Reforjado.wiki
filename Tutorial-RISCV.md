@@ -2,12 +2,12 @@
 Como utilizar y como funciona la demostracion de como correr programas en ensamblador [RISC V](https://riscv.org/) desde la ESP32 (valido unicamente para ESP32 que esten hechas en arquitectura RISC V como la C6, C5, C3, H2, P4, S31)
 
 Existen 2 formas para poder ejecutar el Demo de RISC V:
-1. Desde las apps de la camioneta
+1. Desde las apps del Minino Reforjado
 2. Desde la terminal serial
 
 ## Usando la aplicacion en pantalla 
 ### Qué necesitas
-Solamente necesitas la camioneta, ya que corre RISC V nativamente 
+Solamente necesitas el Minino Reforjado, ya que corre RISC V nativamente 
 
 ### Pasos
 1. Desde apps seleccionamos `ALU RISC V`
@@ -27,11 +27,11 @@ Solamente necesitas la camioneta, ya que corre RISC V nativamente
 
 ### Qué necesitas
 
-- Cable USB a la camioneta o su conexion remota
+- Cable USB al Minino Reforjado o su conexion remota
 - Un monitor serial: el de Arduino IDE, PuTTY, o `screen`/`minicom` en Linux.
 ### Velocidad
 
-La camioneta funciona a **115200 baudios**, 8N1 (8 bits, sin paridad, 1 bit de parada). 
+El Minino Reforjado funciona a **115200 baudios**, 8N1 (8 bits, sin paridad, 1 bit de parada). 
 
 *Esta velocidad aplica a todas las terminales por cable del dispositivo*
 
@@ -42,7 +42,7 @@ La camioneta funciona a **115200 baudios**, 8N1 (8 bits, sin paridad, 1 bit de p
 ![Configuracion de sesion Serial en PuTTY](imgs/configputty1.png)
 ![Configuracion de sesion Serial en PuTTY](imgs/configputty2.png)
 
-4. Una vez abierto el puerto serial, en la camioneta vamos a la seccion de **ajustes** y seleccionamos la **Terminal avanzada** ya que ahi se encuentra la funcionalidad de ALU por medio del puerto serial 
+4. Una vez abierto el puerto serial, en el Minino Reforjado vamos a la seccion de **ajustes** y seleccionamos la **Terminal avanzada** ya que ahi se encuentra la funcionalidad de ALU por medio del puerto serial 
 ![Terminal de alu](imgs/alu1.png)
 
     En este caso por la complejidad de utilizar una ALU y los parametros que tiene, el demo de ALU tiene su propia seccion de ayuda que se invoca con el siguiente comando:

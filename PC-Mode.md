@@ -1,11 +1,11 @@
 # PC-Mode
 
-Conecta la camioneta a una PC por cable USB y se maneja todo desde una terminal (monitor serial, 115200 baudios).
+Conecta el Minino Reforjado a una PC por cable USB y se maneja todo desde una terminal (monitor serial, 115200 baudios).
 
 ## Cómo se usa
 
 1. Entra a la app desde APPS -> PC-Mode.
-2. Conecta el monitor serial de tu PC al puerto de la camioneta.
+2. Conecta el monitor serial de tu PC al puerto del Minino Reforjado.
 3. Escribe `help` para ver todos los comandos disponibles.
 4. BACK en el dispositivo (o `exit`, según el comando disponible) regresa al menú.
 

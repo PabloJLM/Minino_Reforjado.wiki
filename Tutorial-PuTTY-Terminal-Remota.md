@@ -2,11 +2,11 @@
 
 Cómo conectarte con PuTTY a la terminal remota por TCP (puerto 2323) de [Con. Remota (FTP)](Ajustes-Con-Remota-FTP), sin usar el cable USB.
 
-## 1. Activa Con. Remota en la camioneta
+## 1. Activa Con. Remota en el Minino Reforjado
 
 1. En el dispositivo: AJUSTES -> Con. Remota.
 2. Iniciar la conexion
-3. Conectarte al Wifi de la camioneta
+3. Conectarte al Wifi del Minino Reforjado
 
 ## 2. Configura PuTTY
 
@@ -20,7 +20,7 @@ Cómo conectarte con PuTTY a la terminal remota por TCP (puerto 2323) de [Con. R
 
 ## 3. Elige el modo de terminal
 
-Al conectar, la camioneta presenta los dos modos disponibles: 
+Al conectar, el Minino Reforjado presenta los dos modos disponibles: 
 
 ![seleccion de modos](imgs/remota2.png)
 

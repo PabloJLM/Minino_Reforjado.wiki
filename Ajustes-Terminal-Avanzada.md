@@ -27,8 +27,8 @@ Otra terminal por cable, separada de la de PC-Mode, pensada para configurar AP F
 | `btspam enable\|disable <fabricante>` | activa/desactiva un fabricante del Bluetooth Spam |
 | `wifi ssid <nombre>` | red a la que se une en modo STA |
 | `wifi pass <clave>` | contraseña de esa red |
-| `wifi mode ap\|sta` | modo WiFi de la camioneta |
-| `wifi apssid <nombre>` | SSID del AP propio de la camioneta |
+| `wifi mode ap\|sta` | modo WiFi del Minino Reforjado |
+| `wifi apssid <nombre>` | SSID del AP propio del Minino Reforjado |
 | `wifi appass <clave>` | contraseña del AP propio (mín. 8 caracteres) |
 | `wifishow` | ajustes actuales de WiFi remoto |
 | `uptime` | tiempo activo desde el último reinicio |

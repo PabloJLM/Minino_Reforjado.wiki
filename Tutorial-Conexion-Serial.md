@@ -1,22 +1,22 @@
 # Tutorial: Conexión serial
 
-Cómo conectarte a la camioneta por cable USB para ver sus mensajes y usar las terminales que van por Serial (PC-Mode, Terminal Avanzada, Ayuda).
+Cómo conectarte al Minino Reforjado por cable USB para ver sus mensajes y usar las terminales que van por Serial (PC-Mode, Terminal Avanzada, Ayuda).
 
 ## Qué necesitas
 
-- Cable USB a la camioneta
+- Cable USB al Minino Reforjado
 - Un monitor serial: el de Arduino IDE, PuTTY, o `screen`/`minicom` en Linux.
 
 ## Velocidad
 
-La camioneta funciona a **115200 baudios**, 8N1 (8 bits, sin paridad, 1 bit de parada). 
+El Minino Reforjado funciona a **115200 baudios**, 8N1 (8 bits, sin paridad, 1 bit de parada). 
 
 *Esta velocidad aplica a todas las terminales por cable del dispositivo (PC-Mode, Terminal Avanzada)*
 
 ## Arduino IDE
 
 1. Conecta el cable USB.
-2. Herramientas -> Puerto -> selecciona el puerto de la camioneta (aparece como algo tipo `/dev/ttyUSB0`, `/dev/ttyACM0` en Linux, o `COMx` en Windows).
+2. Herramientas -> Puerto -> selecciona el puerto del Minino Reforjado (aparece como algo tipo `/dev/ttyUSB0`, `/dev/ttyACM0` en Linux, o `COMx` en Windows).
 3. Herramientas -> Monitor Serie.
 4. Abajo a la derecha del monitor, pon la velocidad en **115200 baud**.
 
@@ -48,11 +48,11 @@ screen /dev/ttyACM0 115200
 
 ## Qué vas a ver
 
-Al abrir el monitor vas a ver los mensajes de bienvenida e instrucciones que la camioneta imprime
+Al abrir el monitor vas a ver los mensajes de bienvenida e instrucciones que el Minino Reforjado imprime
 
 *Escribe `help` para ver los comandos disponibles de esa pantalla.*
 ![help](imgs/screen3.png)
 
 Para mas informacion de los comandos disponibles visita la pagina de [PC-Mode](PC-Mode)
 
->Como podemos ver, todas las formas llevan al **mismo resultado**, poder interactuar con la camioneta por medio del puerto serial y su terminal.
+>Como podemos ver, todas las formas llevan al **mismo resultado**, poder interactuar con el Minino Reforjado por medio del puerto serial y su terminal.

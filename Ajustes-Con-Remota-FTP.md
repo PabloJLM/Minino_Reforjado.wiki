@@ -1,6 +1,6 @@
 # Con. Remota (FTP)
 
-Conecta la camioneta a WiFi (crea su propio AP) y levanta un servidor FTP más una terminal remota por TCP (puerto 2323), para manejar el dispositivo sin cable.
+Conecta el Minino Reforjado a WiFi (crea su propio AP) y levanta un servidor FTP más una terminal remota por TCP (puerto 2323), para manejar el dispositivo sin cable.
 
 ## Cómo se usa
 
