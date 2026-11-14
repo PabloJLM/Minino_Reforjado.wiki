@@ -6,7 +6,7 @@ Guía de uso de cada app y ajuste del **Minino Reforjado**.
 
 ## Qué es
 
-El Minino Reforjado es un dispositivo portátil para pruebas de seguridad WiFi y Bluetooth, basado en un **ESP32-C6**. Tiene pantalla OLED, 4 botones de navegación, buzzer, 9 NeoPixels, GPS y lector de SD, y no necesita PC ni conexión a internet para funcionar — todo se maneja desde su propia pantalla y botones, aunque varias apps también se pueden controlar por cable o por WiFi desde una PC.
+El Minino Reforjado es un dispositivo portátil para pruebas de seguridad WiFi y Bluetooth, basado en un **ESP32-C6**. Tiene pantalla OLED, 4 botones de navegación, buzzer, 9 NeoPixels y lector de SD, y no necesita PC ni conexión a internet para funcionar — todo se maneja desde su propia pantalla y botones, aunque varias apps también se pueden controlar por cable o por WiFi desde una PC.
 
 Es un proyecto educativo de ciberseguridad hecho en Tesla Lab (Universidad Galileo): sirve para mostrar en vivo cómo funcionan ataques y técnicas comunes contra redes WiFi y Bluetooth (portales cautivos, flood de APs, spam de Bluetooth, sniffing de paquetes) y también para experimentar con RISC-V (la ALU corre nativamente en el C6, que es RISC-V) y con AES-128 usando el acelerador criptográfico de hardware del chip.
 
@@ -16,7 +16,6 @@ El hardware es conceptualmente igual al de [Minino](https://github.com/EDtheMake
 
 - **MCU:** ESP32-C6-WROOM-1U (antena externa por U.FL)
 - **Pantalla:** OLED SH1106 128x64, I2C
-- **GPS:** ATGM336H-6N-74, 115200 baudios (antena pasiva + LNA)
 - **NeoPixel:** 9 LEDs
 - **Botones:** SELECT, UP, DOWN, BACK
 - Buzzer, lector de tarjeta SD
@@ -37,8 +36,6 @@ MENU
 │   ├── Wifi Captive Portal
 │   ├── AP Flood
 │   ├── Bluetooth Spam
-│   ├── GPS Position
-│   ├── Wardriving        (reservado, sin programar)
 │   ├── Sniffer
 │   ├── PC-Mode
 │   ├── BLE Scanner
@@ -64,8 +61,6 @@ MENU
 | [Wifi Captive Portal](Wifi-Captive-Portal) | Crea un AP con portal cautivo (HTML/CSS editable por SD) para pruebas de ingeniería social; registra quién se conecta en un log. |
 | [AP Flood](AP-Flood) | Llena el entorno de redes WiFi falsas con nombres configurables. |
 | [Bluetooth Spam](Bluetooth-Spam) | Manda anuncios BLE que disparan los popups de emparejamiento de Apple/Microsoft/Samsung/etc, con MAC distinta cada vez. |
-| [GPS Position](GPS-Position) | Muestra la posición en vivo del módulo GPS. |
-| [Wardriving](Wardriving) | Reservado en el menú, todavía sin programar (depende del GPS). |
 | [Sniffer](Sniffer) | Captura paquetes WiFi del ambiente y los guarda en la SD. |
 | [PC-Mode](PC-Mode) | Controla el dispositivo entero desde una terminal por cable USB. |
 | [BLE Scanner](BLE-Scanner) | Busca y lista dispositivos Bluetooth cercanos (MAC). |
@@ -92,8 +87,3 @@ MENU
 ## Addons
 
 - [Addons (módulos externos por UART / PCB dedicada)](Addons)
-
-## Problemas conocidos
-
-- **GPS Position:** el módulo prende y da señal, pero no está confirmado que la pantalla muestre bien la posición.
-- **Wardriving:** reservado en el menú pero sin programar, por los mismos problemas de GPS.
