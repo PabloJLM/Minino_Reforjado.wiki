@@ -10,7 +10,7 @@ El Minino Reforjado es un dispositivo portátil para pruebas de seguridad WiFi y
 
 Es un proyecto educativo de ciberseguridad hecho en Tesla Lab (Universidad Galileo): sirve para mostrar en vivo cómo funcionan ataques y técnicas comunes contra redes WiFi y Bluetooth (portales cautivos, flood de APs, spam de Bluetooth, sniffing de paquetes) y también para experimentar con RISC-V (la ALU corre nativamente en el C6, que es RISC-V) y con AES-128 usando el acelerador criptográfico de hardware del chip.
 
-El hardware es conceptualmente igual al de [Minino](https://github.com/EDtheMaker/minino) de Electronic Cats, pero el layout físico y **todo el firmware son propios e independientes** (no es un fork en GitHub).
+El hardware es conceptualmente igual al de [Minino](https://github.com/EDtheMaker/minino) de Electronic Cats, pero el layout físico es propio y **todo el firmware es propio** (no es un fork en GitHub).
 
 ## Hardware
 
